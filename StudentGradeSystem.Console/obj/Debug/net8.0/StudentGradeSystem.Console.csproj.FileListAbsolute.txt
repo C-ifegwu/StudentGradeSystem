@@ -1,0 +1,14 @@
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/bin/Debug/net8.0/StudentGradeSystem.Console
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/bin/Debug/net8.0/StudentGradeSystem.Console.deps.json
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/bin/Debug/net8.0/StudentGradeSystem.Console.runtimeconfig.json
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/bin/Debug/net8.0/StudentGradeSystem.Console.dll
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/bin/Debug/net8.0/StudentGradeSystem.Console.pdb
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/obj/Debug/net8.0/StudentGradeSystem.Console.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/obj/Debug/net8.0/StudentGradeSystem.Console.AssemblyInfoInputs.cache
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/obj/Debug/net8.0/StudentGradeSystem.Console.AssemblyInfo.cs
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/obj/Debug/net8.0/StudentGradeSystem.Console.csproj.CoreCompileInputs.cache
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/obj/Debug/net8.0/StudentGradeSystem.Console.dll
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/obj/Debug/net8.0/refint/StudentGradeSystem.Console.dll
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/obj/Debug/net8.0/StudentGradeSystem.Console.pdb
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/obj/Debug/net8.0/StudentGradeSystem.Console.genruntimeconfig.cache
+/home/ubuntu/StudentGradeSystem/StudentGradeSystem.Console/obj/Debug/net8.0/ref/StudentGradeSystem.Console.dll
