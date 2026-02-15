@@ -1,0 +1,14 @@
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\bin\Debug\net7.0\StudentGradeSystem.Console.exe
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\bin\Debug\net7.0\StudentGradeSystem.Console.deps.json
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\bin\Debug\net7.0\StudentGradeSystem.Console.runtimeconfig.json
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\bin\Debug\net7.0\StudentGradeSystem.Console.dll
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\bin\Debug\net7.0\StudentGradeSystem.Console.pdb
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\obj\Debug\net7.0\StudentGradeSystem.Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\obj\Debug\net7.0\StudentGradeSystem.Console.AssemblyInfoInputs.cache
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\obj\Debug\net7.0\StudentGradeSystem.Console.AssemblyInfo.cs
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\obj\Debug\net7.0\StudentGradeSystem.Console.csproj.CoreCompileInputs.cache
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\obj\Debug\net7.0\StudentGradeSystem.Console.dll
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\obj\Debug\net7.0\refint\StudentGradeSystem.Console.dll
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\obj\Debug\net7.0\StudentGradeSystem.Console.pdb
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\obj\Debug\net7.0\StudentGradeSystem.Console.genruntimeconfig.cache
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.Console\obj\Debug\net7.0\ref\StudentGradeSystem.Console.dll

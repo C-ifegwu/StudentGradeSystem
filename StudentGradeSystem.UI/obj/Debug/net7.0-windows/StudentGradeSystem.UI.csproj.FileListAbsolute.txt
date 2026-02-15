@@ -1,0 +1,14 @@
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\bin\Debug\net7.0-windows\StudentGradeSystem.UI.exe
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\bin\Debug\net7.0-windows\StudentGradeSystem.UI.deps.json
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\bin\Debug\net7.0-windows\StudentGradeSystem.UI.runtimeconfig.json
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\bin\Debug\net7.0-windows\StudentGradeSystem.UI.dll
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\bin\Debug\net7.0-windows\StudentGradeSystem.UI.pdb
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\obj\Debug\net7.0-windows\StudentGradeSystem.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\obj\Debug\net7.0-windows\StudentGradeSystem.UI.AssemblyInfoInputs.cache
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\obj\Debug\net7.0-windows\StudentGradeSystem.UI.AssemblyInfo.cs
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\obj\Debug\net7.0-windows\StudentGradeSystem.UI.csproj.CoreCompileInputs.cache
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\obj\Debug\net7.0-windows\StudentGradeSystem.UI.dll
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\obj\Debug\net7.0-windows\refint\StudentGradeSystem.UI.dll
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\obj\Debug\net7.0-windows\StudentGradeSystem.UI.pdb
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\obj\Debug\net7.0-windows\StudentGradeSystem.UI.genruntimeconfig.cache
+C:\Users\ifegw\Downloads\StudentGradeSystem\StudentGradeSystem\StudentGradeSystem.UI\obj\Debug\net7.0-windows\ref\StudentGradeSystem.UI.dll

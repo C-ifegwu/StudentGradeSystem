@@ -16,7 +16,7 @@ The application supports the following functionalities:
 ## Technical Details
 
 *   **Language:** C#
-*   **Framework:** .NET 8.0
+*   **Framework:** .NET 7.0
 *   **Data Structure:** `Dictionary<string, int>` to store student names and grades.
 *   **User Interface:**
     *   Console Application
@@ -27,7 +27,7 @@ The application supports the following functionalities:
 
 ### Prerequisites
 
-*   .NET SDK 8.0 or higher installed.
+*   .NET SDK 7.0 or higher installed.
 
 ### Running the Console Application
 
